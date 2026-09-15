@@ -27,26 +27,26 @@ return(
             <img className="w-[80%]" src={LogoMovie} alt="Logositemovie" />
         </div>
         <div>
-            <span className="flex pt-5 px-5"><House className="mr-3" />Home</span>
-            <span className="flex pt-5 px-5"><Film className="mr-3" />Movies</span>
-            <span className="flex pt-5 px-5"><Clapperboard className="mr-3" />Series</span>
-            <span className="flex pt-5 px-5"> <Cat className="mr-3" />Anime</span>
-            <span className="flex pt-5 px-5"><NotebookTabs className="mr-3" />MyList</span>
+            <Link className="flex pt-5 px-5 font-Inter" to="/"  ><House className="mr-3" />Home</Link>
+            <span className="flex pt-5 px-5 font-Inter"><Film className="mr-3" />Movies</span>
+            <span className="flex pt-5 px-5 font-Inter"><Clapperboard className="mr-3" />Series</span>
+            <span className="flex pt-5 px-5 font-Inter"> <Cat className="mr-3" />Anime</span>
+            <span className="flex pt-5 px-5 font-Inter"><NotebookTabs className="mr-3" />MyList</span>
         </div>
         <div className="mt-10 mx-5 pt-8 border-t border-white/10 ">
             <div>
-                <h3>Genres</h3>
+                <h3 className="font-Inter">Genres</h3>
             </div>
             <div className="flex flex-col">
-                <Link to="/Action" className="flex pt-5 pb-5 " ><Swords /> <span>Action</span></Link>
-                <Link to="/Adventure" className="flex pb-5 "  ><Kayak  />Adventure</Link>
-                <Link to="/Comedy" className="flex pb-5" ><FaceGrinning />Comedy</Link>
-                <Link to="/Drama" className="flex pb-5" ><Drama />Drama</Link>
-                <Link to="/Fantasy" className="flex pb-5" ><Balloon />Fantasy</Link>
-                <Link to="/Horror" className="flex pb-5" ><Ghost />Horror</Link>
-                <Link to="/Sci-Fi" className="flex pb-5" ><Germ />Sci-Fi</Link>
-                <Link to="/Thriller" className="flex pb-5" ><Flame />Thriller</Link>
-                <Link to="/Romance" className="flex pb-5"><Heart />Romance</Link>
+                <Link to="/Action" className="flex pt-5 pb-5 font-Inter" ><Swords className="mr-2" /> <span>Action</span></Link>
+                <Link to="/Adventure" className="flex pb-5 font-Inter"  ><Kayak className="mr-2"  />Adventure</Link>
+                <Link to="/Comedy" className="flex pb-5 font-Inter" ><FaceGrinning className="mr-2" />Comedy</Link>
+                <Link to="/Drama" className="flex pb-5 font-Inter" ><Drama className="mr-2" />Drama</Link>
+                <Link to="/Fantasy" className="flex pb-5 font-Inter" ><Balloon className="mr-2" />Fantasy</Link>
+                <Link to="/Horror" className="flex pb-5 font-Inter" ><Ghost className="mr-2" />Horror</Link>
+                <Link to="/Sci-Fi" className="flex pb-5 font-Inter" ><Germ className="mr-2" />Sci-Fi</Link>
+                <Link to="/Thriller" className="flex pb-5 font-Inter" ><Flame className="mr-2" />Thriller</Link>
+                <Link to="/Romance" className="flex pb-5 font-Inter"><Heart className="mr-2" />Romance</Link>
             </div>
         </div>
     <div className="px-6 border-2 border-[#14164A] bg-[#14164A] mt-20 mx-5 rounded-2xl">
@@ -54,9 +54,9 @@ return(
              <img className="w-[35%] -ml-4" src={crown} alt="crownicone" />
          </div>
          <div className="-mx-2 leading-5 mb-1">
-         <p> Dicvover <br /> Your Next Favorite <br /> Movie </p>
+         <p className="font-Interbold  text-white"> Dicvover <br /> Your Next Favorite <br /> Movie </p>
          <br />
-         <h5> Explore thousends of movies and series, all in one place. </h5>
+         <h5 className="font-Inter text-sm"> Explore thousends of movies and series, all in one place. </h5>
          </div>
     </div>
     </section>

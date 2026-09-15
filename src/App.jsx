@@ -2,6 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import Card from "./Components/Card";
 import SideBar from "./Components/SideBar";
 import TopSection from "./Components/TopSection";
+import Single from "./Components/Single";
 
 function App() {
 
@@ -13,6 +14,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Card />} />
         <Route path="/:genre" element={<Card />} />
+          <Route path="/:genre/:single" element={<Single/>} />
+        <Route/>
       </Routes>
       </div>
     </main>
