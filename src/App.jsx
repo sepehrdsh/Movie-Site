@@ -1,22 +1,21 @@
-import { Routes, Route, Link } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import Card from "./Components/Card";
+import SideBar from "./Components/SideBar";
+import TopSection from "./Components/TopSection";
+
 function App() {
 
   return (
-    <>
-      <nav className="flex gap-10 ">
-        <Link to="/">ALL Genre</Link>
-        <Link to="/Action">Action</Link>
-        <Link to="/Drama">Drama</Link>
-        <Link to="/Horror">Horror</Link>
-        <Link to="/Food">Food</Link>
-        <Link to="/Comedy">Comedy</Link>
-      </nav>
+    <main className="flex bg-[#0e132c] text-white/70">
+      <SideBar />
+      <div className="flex flex-col flex-5 border-l-2 border-white/10 backdrop-blur-sm bg-[#090D1A]">
+      <TopSection />
       <Routes>
-        <Route path="/:MovieId" element={<Card />} />
+        <Route path="/" element={<Card />} />
+        <Route path="/:genre" element={<Card />} />
       </Routes>
-      <Card />
-    </>
+      </div>
+    </main>
   );
 }
 
