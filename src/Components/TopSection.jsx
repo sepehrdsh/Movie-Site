@@ -11,7 +11,7 @@ function TopSection() {
             <input className="pl-1 w-[40%] font-Inter" type="text" placeholder="Search for Movies,Series,Anime..." />
             </div>
 
-            <div className="pt-10 ">
+            <div className="pt-10  ">
                 <h1 className="font-semibold text-[#555FE5] font-Interbold tracking-wider text-xl"> MOVIES </h1>
                 <h3 className="pt-3 font-extrabold text-white text-5xl font-Interbold"> Latest Movies </h3>
                 <p className="pt-3 pb-8  font-Inter text-white"> Discover the Newest and Most Exciting movies, all in one place. </p>

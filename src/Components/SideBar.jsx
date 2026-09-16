@@ -33,7 +33,7 @@ return(
             <span className="flex pt-5 px-5 font-Inter"> <Cat className="mr-3" />Anime</span>
             <span className="flex pt-5 px-5 font-Inter"><NotebookTabs className="mr-3" />MyList</span>
         </div>
-        <div className="mt-10 pt-8 -mx-5  border-t-1 border-white/10">
+        <div className="mt-10 pt-8 -mx-5  border-t border-white/10">
             <div>
                 <h3 className="font-Inter">Genres</h3>
             </div>
