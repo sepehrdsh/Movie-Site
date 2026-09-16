@@ -22,18 +22,18 @@ import crown from "../assets/Images/crown.png";
 
 function SideBar() {
 return(
-    <section className='flex flex-col flex-1' > 
-        <div className="flex pl-1 pt-2 ">
-            <img className="w-[80%]" src={LogoMovie} alt="Logositemovie" />
+    <section className='flex flex-col  flex-1  bg-[#0e132c] px-10' > 
+        <div className="w-50 pt-2 -ml-10 ">
+            <img className=" " src={LogoMovie} alt="Logositemovie" />
         </div>
-        <div>
-            <Link className="flex pt-5 px-5 font-Inter" to="/"  ><House className="mr-3" />Home</Link>
+        <div className="-ml-10">
+            <Link className="flex pt-5 px-5 font-inter" to="/"  ><House className="mr-3" />Home</Link>
             <span className="flex pt-5 px-5 font-Inter"><Film className="mr-3" />Movies</span>
             <span className="flex pt-5 px-5 font-Inter"><Clapperboard className="mr-3" />Series</span>
             <span className="flex pt-5 px-5 font-Inter"> <Cat className="mr-3" />Anime</span>
             <span className="flex pt-5 px-5 font-Inter"><NotebookTabs className="mr-3" />MyList</span>
         </div>
-        <div className="mt-10 mx-5 pt-8 border-t border-white/10 ">
+        <div className="mt-10 pt-8 -mx-5  border-t-1 border-white/10">
             <div>
                 <h3 className="font-Inter">Genres</h3>
             </div>
@@ -49,14 +49,14 @@ return(
                 <Link to="/Romance" className="flex pb-5 font-Inter"><Heart className="mr-2" />Romance</Link>
             </div>
         </div>
-    <div className="px-6 border-2 border-[#14164A] bg-[#14164A] mt-20 mx-5 rounded-2xl">
-         <div className="">
-             <img className="w-[35%] -ml-4" src={crown} alt="crownicone" />
+    <div className=" border-5 border-[#14164A] bg-[#14164A] -mx-5 mt-20 -ml-5 pl-1  rounded-2xl">
+         <div>
+             <img className="w-[35%] -ml-2" src={crown} alt="crownicone" />
          </div>
-         <div className="-mx-2 leading-5 mb-1">
-         <p className="font-Interbold  text-white"> Dicvover <br /> Your Next Favorite <br /> Movie </p>
+         <div className=" leading-5 mb-1 ">
+         <p className="font-Interbold  text-white ml-2"> Dicvover <br /> Your Next Favorite <br /> Movie </p>
          <br />
-         <h5 className="font-Inter text-sm"> Explore thousends of movies and series, all in one place. </h5>
+         <h5 className="font-Inter text-sm ml-2 xl:text-xs"> Explore thousends of movies and series, all in one place. </h5>
          </div>
     </div>
     </section>

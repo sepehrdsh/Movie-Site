@@ -5,7 +5,7 @@ function TopSection() {
     
 
     return(
-        <section className="flex px-5 flex-col pt-4">
+        <section className="flex px-5 flex-col pt-4 px-15">
             <div className="flex px-5 justify-self-center border border-2 border-white/10 backdrop-blur-sm rounded-3xl py-3  bg-[#141B2D]">
             <Search />
             <input className="pl-1 w-[40%] font-Inter" type="text" placeholder="Search for Movies,Series,Anime..." />

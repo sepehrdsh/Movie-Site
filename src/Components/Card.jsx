@@ -1,6 +1,6 @@
 import { ArrowBigRightDash } from "lucide-react";
-import { useEffect, useState  } from "react";
-import { useParams ,NavLink } from "react-router-dom";
+import { useEffect , useState  } from "react";
+import { useParams , NavLink  } from "react-router-dom";
 import axios from "axios";
 
 
@@ -53,7 +53,7 @@ console.log(responses);
 
 
   return (
-    <section className="grid grid-cols-1 gap-8 px-5 text-white md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4 xl:gap-5 xl:px-8 xl:w-[100%] xl:h-[45%]">
+    <section className="grid grid-cols-1 gap-8 px-5 text-white md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4 xl:gap-5 xl:px-15 xl:h-[45%]">
       {movies
       .filter((movie) =>{
         if(!genre) return true;
@@ -66,7 +66,7 @@ console.log(responses);
       }).map((movie) => (
         <div className=" rounded-2xl border-2 border-white/10 backdrop-blur-sm bg-white/10 transition duration-300 hover:-translate-y-1 hover:border-white/20 pb-7 " key={movie.id}>
           <div className="overflow-hidden">
-            <img className=" aspect-4/5 rounded-t-2xl " src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`} alt="movie-poster" />
+            <img className=" aspect-6/7 rounded-t-2xl " src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`} alt="movie-poster" />
             </div>
           <div className="flex flex-col bg-linear-to-t from-transparent to-[#111a38] pt-3 pl-2">
             <div className="flex flex-1"><h3 className="flex-1 pl-0.5 font-semibold leading-6 line-clamp-1 md:text-md">{movie.title}</h3></div>
@@ -78,7 +78,7 @@ console.log(responses);
             <div className="text-xl pl-1 mt-1 text-white/60 md:text-md"><span>{movie.release_date.split("-")[0]}</span></div>
           </div>
             <div className="flex justify-center">
-              <NavLink className="flex items-center justify-center text-xs mt-5   rounded-xl bg-[#554EF6]  py-2 font-bold transition duration-300 hover:bg-[#625cf7] hover:shadow-[0_0_15px_rgba(85,78,246,0.35)]  truncate "><span className="
+              <NavLink to={`/movie/${movie.id}`} className="flex items-center justify-center text-xs mt-5   rounded-xl bg-[#554EF6]  py-2 font-Inter transition duration-300 hover:bg-[#625cf7] hover:shadow-[0_0_15px_rgba(85,78,246,0.35)]  truncate "><span className="
               px-10 flex place-content-center items-center ">View Movie <ArrowBigRightDash className="pt-1 pl-1" /></span></NavLink>
             </div>
             
