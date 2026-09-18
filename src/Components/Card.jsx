@@ -53,7 +53,7 @@ console.log(responses);
 
 
   return (
-    <section className="grid grid-cols-1 gap-8 px-5 text-white md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4 xl:gap-5 xl:px-15 xl:h-[45%]">
+    <section className="grid grid-cols-1 px-2  pr-8 gap-y-6  md:gap-8 lg:gap-8 md:px-5 lg:px-5 text-white md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4 xl:gap-5 xl:px-15 xl:h-[45%]">
       {movies
       .filter((movie) =>{
         if(!genre) return true;
@@ -64,7 +64,7 @@ console.log(responses);
         return movieGenre;
         
       }).map((movie) => (
-        <div className=" rounded-2xl border-2 border-white/10 backdrop-blur-sm bg-white/10 transition duration-300 hover:-translate-y-1 hover:border-white/20 pb-7 " key={movie.id}>
+        <div className="rounded-2xl border-2 border-white/10 backdrop-blur-sm bg-white/10 transition duration-300 hover:-translate-y-1 hover:border-white/20 " key={movie.id}>
           <div className="overflow-hidden">
             <img className=" aspect-6/7 rounded-t-2xl " src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`} alt="movie-poster" />
             </div>
@@ -78,8 +78,8 @@ console.log(responses);
             <div className="text-xl pl-1 mt-1 text-white/60 md:text-md"><span>{movie.release_date.split("-")[0]}</span></div>
           </div>
             <div className="flex justify-center">
-              <NavLink to={`/movie/${movie.id}`} className="flex items-center justify-center text-xs mt-5   rounded-xl bg-[#554EF6]  py-2 font-Inter transition duration-300 hover:bg-[#625cf7] hover:shadow-[0_0_15px_rgba(85,78,246,0.35)]  truncate "><span className="
-              px-10 flex place-content-center items-center ">View Movie <ArrowBigRightDash className="pt-1 pl-1" /></span></NavLink>
+              <NavLink to={`/movie/${movie.id}`} className="mb-7 md:flex md:items-center md:justify-center md:text-xs mt-5   rounded-xl bg-[#554EF6]  py-2 font-Inter transition duration-300 hover:bg-[#625cf7] hover:shadow-[0_0_15px_rgba(85,78,246,0.35)]  truncate ">
+              <span className="px-10 flex place-content-center items-center ">View Movie <ArrowBigRightDash className=" pl-1" /></span></NavLink>
             </div>
             
         </div>
