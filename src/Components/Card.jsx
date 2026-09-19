@@ -81,7 +81,6 @@ console.log(responses);
               <NavLink to={`/movie/${movie.id}`} className="mb-7 md:flex md:items-center md:justify-center md:text-xs mt-5   rounded-xl bg-[#554EF6]  py-2 font-Inter transition duration-300 hover:bg-[#625cf7] hover:shadow-[0_0_15px_rgba(85,78,246,0.35)]  truncate ">
               <span className="px-10 flex place-content-center items-center ">View Movie <ArrowBigRightDash className=" pl-1" /></span></NavLink>
             </div>
-            
         </div>
       ))}
     </section>

@@ -30,7 +30,7 @@ function TopSection() {
 {loading && <p>Loading...</p>}
 console.log("render", newresult);
   return (
-    <section className=" pt-10 pr-6.5    md:flex md:px-5 md:flex-col md:pt-4 md:px-15  lg:flex lg:px-5 lg:flex-col lg:pt-4 lg:px-15">
+    <section className="pt-10 pr-6.5 md:flex md:px-5 md:flex-col md:pt-4 md:px-15  lg:flex lg:px-5 lg:flex-col lg:pt-4 lg:px-15">
       <div className="flex px-5 justify-self-center border border-3 border-white/10 backdrop-blur-sm rounded-3xl py-3  bg-[#141B2D]">
         <Search />
         <input
@@ -51,7 +51,7 @@ console.log("render", newresult);
           </div>
         ))}
       </div>
-      <div className=" items-center px-2 md:px-10 pt-10 md:pl-2.5">
+      <div className="items-center -ml-2 md:px-10 pt-10 md:pl-2.5">
         <h1 className="font-semibold  text-[#555FE5] font-Interbold tracking-wider text-xl">
           MOVIES
         </h1>

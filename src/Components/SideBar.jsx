@@ -18,16 +18,17 @@ import { Heart } from "lucide-react";
 import crown from "../assets/Images/crown.png";
 import { useState } from "react";
 import { SquareMenu } from "lucide-react";
+import { LogIn } from "lucide-react";
 
 
 function SideBar() {
   const [isNavOpen, setIsNavOpen] = useState(false);
   return (
-    <section className="md:relative md:flex md:flex-col  md:flex-1  md:bg-[#090e1a]  md:px-10">
+    <section className="relative lg:px-9 md:relative md:flex md:flex-col  md:flex-1  md:bg-[#090e1a]  md:px-1">
       <div className="lg:hidden">
         <SquareMenu onClick={() => setIsNavOpen((prev) => !prev)} />
       </div>
-      <div className={`fixed w-full bg-[#0e132c] z-50  transition-transform duration-300 ${isNavOpen ? "translate-x-0" : "-translate-x-full"}`}>
+      <div className={`fixed w-full bg-[#0e132c] z-50  transition-transform duration-300 md:mt-7 ${isNavOpen ? "translate-x-0" : "-translate-x-full"}`}>
         <div className="absolute ml-1 top-1 z-50 bg-[#0e132c] w-64 p-5">
           <div className="md:w-50 md:pt-2 md:-ml-10 ">
             <Link onClick={() => setIsNavOpen(false)} to="/"><img className="md:px-1 " src={LogoMovie} alt="Logositemovie" /></Link>
@@ -95,7 +96,12 @@ function SideBar() {
                 <Heart className="mr-2" />
                 Romance
               </Link>
+               <Link to="/Login" className="flex pb-5 font-Inter" >
+               <LogIn className="mr-2" />
+               Login 
+               </Link>
             </div>
+
           </div>
           <div className="border-5 border-[#14164A] bg-[#14164A] md:-mx-5 md:mt-20 md:-ml-5 md:pl-1  rounded-2xl">
             <div>
@@ -180,7 +186,11 @@ function SideBar() {
             <Heart className="mr-2" />
             Romance
           </Link>
+          <Link to="/Login" className="flex pb-5 font-Inter"><LogIn className="mr-3" />
+           Login 
+           </Link>
         </div>
+        
       </div>
       <div className=" border-5 border-[#14164A] bg-[#14164A] -mx-5 mt-20 -ml-5 pl-1  rounded-2xl">
         <div>
