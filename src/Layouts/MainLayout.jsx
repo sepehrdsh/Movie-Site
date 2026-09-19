@@ -1,6 +1,7 @@
 import { Outlet } from "react-router-dom";
 import SideBar from "../Components/SideBar";
 import TopSection from "../Components/TopSection";
+// import Btop from "../Components/Btop";
 
 function MainLayout() {
   return (
@@ -10,6 +11,7 @@ function MainLayout() {
         <TopSection />
         <Outlet />
       </div>
+      {/* <Btop /> */}
     </main>
   );
 }

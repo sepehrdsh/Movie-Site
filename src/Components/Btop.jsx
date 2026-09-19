@@ -1,28 +1,31 @@
-// import { useEffect, useState } from "react";
-// import { CircleArrowUp } from "lucide-react";
+import { useEffect, useState } from "react";
+import { CircleArrowUp } from "lucide-react";
 
-// function Btop () {
+function Btop() {
+  const [ShowGoTop, setShowGoTop] = useState(false);
+  const handleScroll = () => {
+    // console.log(window.pageYOffset);
+    if (window.pageYOffset > 500) {
+      setShowGoTop(true);
+    } else {
+      setShowGoTop(false);
+    }
+  };
+  useEffect(() => {
+    window.addEventListener("scroll", handleScroll);
+  }, []);
+  const scrollToTop = () => {
+    window.scrollTo(0, 0);
+  };
+  if (!ShowGoTop) return null;
 
-//     const [ ShowGoTop , setShowGoTop] = useState(false);
-//     const [position , setPosition] = useState();
-//     const [handleVisibleButton , setHandleVisibleButton] = useState;
-//     const handleButton = () => {
-//         const postition = window.pageYOffset;
-//         setScrollPosition(position);
-
-//         if(scrollPosition > 500) {
-//             return setShowGoTop("goTop");
-//         } else if (scrollPosition < 500) {
-//             return setShowGoTop ("goTopHidden");
-//         }
-//     };
-
-// useEffect (()=>{
-//     window.addEventListener("scroll" , handleVisibleButton)
-// },[])
-//     return(
-//         <button onClick={setTotop}><CircleArrowUp /></button>
-
-//     )
-// }
-// export default Btop;
+  return (
+    <button
+      className="fixed bottom-8 right-8 bg-[#554EF6] text-white p-3 rounded-full shadow-lg hover:bg-[#625cf7] transition duration-300 z-50"
+      onClick={scrollToTop}
+    >
+      <CircleArrowUp />
+    </button>
+  );
+}
+export default Btop;

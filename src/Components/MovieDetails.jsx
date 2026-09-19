@@ -32,7 +32,7 @@ function MovieDetails() {
   return (
   <section className=" bg-[#0e132c] text-white flex items-center justify-center px-8">
     <div className="flex flex-col mt-4  w-[90%] lg:gap-10  lg:flex lg:flex-row xl:mb-8.5 md:mt-10 lg:mb-48.5">
-      <div><img className="w-[100%] lg:w-87.5 rounded-3xl" src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`} alt={movie.title}/>
+      <div><img className="w-full lg:w-87.5 rounded-3xl" src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`} alt={movie.title}/>
       </div>
       <div className="flex flex-col justify-center gap-5">
         <h1 className="text-5xl font-bold">{movie.title}</h1>

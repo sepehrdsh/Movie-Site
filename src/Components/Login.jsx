@@ -43,19 +43,18 @@ function Login() {
 
 
   return (
-    <section className="w-full h-screen  bg-[#0e132c] text-white/70 ">
-        <header className=" w-full h-[10%] pt-5 justify-center flex bg-[#141B2D]">
-            <div className="flex gap-120 justify-between">
-                <div className="flex  gap-10">
-                <Link to="/"> Home </Link>
-                <Link to="/">Movie</Link>
-                <button onClick={handleLogout} className="pb-4 hover:cursor-pointer hover:bg-transparent" type="button">Exit</button>
+    <section className="w-screen h-[440px]  md:w-full md:h-screen  lg:w-full lg:h-[599px]  bg-[#0e132c] text-white/70 ">
+        <header className="flex  md:w-full md:h-[10%] md:pt-1 md:justify-center md:flex lg:w-full lg:h-[10%] lg:pt-1 lg:px-5 lg:pr-9 lg:justify-center lg:flex bg-[#141B2D]">
+            <div className="flex justify-between items-center gap-4 w-full pt-1 md:gap-25 lg:gap-30">                
+                <div className="flex gap-3 md:flex  md:gap-9 lg:flex lg:mt-1">
+                    <Link to="/"> Home </Link>
+                    <Link to="/">Movie</Link>
+                    <button onClick={handleLogout} className="md:pb-4 lg:pb-4 hover:cursor-pointer hover:bg-transparent" type="button">Exit</button>
                 </div>
-                <div>{isLogin ? <span>{username}</span> : <button  className="bg-[#D7293C] py-1 px-1 -mt-1 rounded-sm text-white font-Inter" type="button">Username</button>}</div>
+                <div>{isLogin ? <span>{username}</span> : <button  className= " bg-[#D7293C]  px-1 md:-mt-1 rounded-sm text-white font-Inter" type="button">Username</button>}</div>
             </div>
-
         </header>
-        <form onSubmit={handleLogin} className="w-[22%] h-[50%] mt-30 p-8 -m-10 flex flex-col rounded-2xl justify-self-center items-center border-2 border-white/10 backdrop-blur-sm bg-white/10">
+        <form onSubmit={handleLogin} className=" mt-20 pt-5 px-5 pb-5  md:w-[40%] md:h-[60%] md:mt-20 md:p-5 md:-m-11 lg:w-[30%] lg:h-[50%] lg:mt-25 lg:p-8  flex flex-col rounded-2xl justify-self-center items-center border-2 border-white/10 backdrop-blur-sm bg-white/10">
                 <div className="flex justify-center">
                         <h3 className="font-bold text-xl">Login</h3>
                         </div>

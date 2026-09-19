@@ -4,6 +4,7 @@ import MovieDetails from"./Components/MovieDetails";
 import MainLayout from "./Layouts/MainLayout";
 import Login from "./Components/Login";
 import { createContext, useEffect, useState } from "react";
+import Btop from "./Components/Btop";
 
 export const AppContext = createContext(null);
 
@@ -36,6 +37,7 @@ function App() {
         </Routes>
         </div>
       </main>
+      <Btop />
     </AppContext.Provider> 
   );
 }
