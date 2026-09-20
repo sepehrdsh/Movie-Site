@@ -58,7 +58,6 @@ console.log(responses);
       .filter((movie) =>{
         if(!genre) return true;
         console.log(movies);
-        // console.log(movies[1]?.genre_ids);
         const genreId = genres[genre]
         const movieGenre = movie.genre_ids.includes(genreId)
         return movieGenre;
