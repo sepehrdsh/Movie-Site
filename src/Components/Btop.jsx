@@ -4,7 +4,6 @@ import { CircleArrowUp } from "lucide-react";
 function Btop() {
   const [ShowGoTop, setShowGoTop] = useState(false);
   const handleScroll = () => {
-    // console.log(window.pageYOffset);
     if (window.pageYOffset > 500) {
       setShowGoTop(true);
     } else {
