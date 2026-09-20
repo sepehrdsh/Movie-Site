@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🎬 سینمورا |CINEMORA
+# 🎬 CINEMORA
 
-### دنیای فیلم‌ها، فقط یه کلیک باهات فاصله داره
+### The world of movies, just one click away
 
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 [![TMDB](https://img.shields.io/badge/TMDB%20API-01B4E4?style=for-the-badge&logo=themoviedatabase&logoColor=white)](https://www.themoviedb.org/documentation/api)
@@ -12,57 +12,58 @@
 
 ---
 
-## ✨ سینمورا چیه؟
+## ✨ What is CINEMORA?
 
-**سینمورا** یه وب‌اپلیکیشن سریع، شیک و کاملاً ریسپانسیو برای عاشقای دنیای سینماست؛ جایی که می‌تونی با چند حرف تایپ، به دیتابیس عظیم **TMDB** وصل بشی و هر فیلمی که تو ذهنته رو در کسری از ثانیه پیدا کنی. ساخته‌شده با **React**، با تمرکز روی تجربه‌ی کاربری روان — چه پای سیستم باشی، چه گوشیت دستت باشه.
-## 🔥 نکات قوت
+**CINEMORA** is a fast, sleek, and fully responsive web app built for movie lovers. Just type a few letters and tap into the massive **TMDB** database to find any movie you're thinking of in a fraction of a second. Built with **React**, with a sharp focus on smooth user experience — whether you're on desktop or scrolling from your phone.
 
-- ⚛️ **ساخته‌شده با React** — معماری کامپوننت‌محور، سریع و مقیاس‌پذیر
-- 🎥 **اتصال زنده به TMDB API** — دسترسی به هزاران فیلم با اطلاعات به‌روز و دقیق
-- 🔍 **جستجوی هوشمند فیلم** — پیدا کردن هر فیلمی، همون لحظه‌ای که تایپش می‌کنی
-- 📱 **کاملاً ریسپانسیو** — تجربه‌ی یکسان و بی‌نقص روی موبایل، تبلت و دسکتاپ
-- 🍔 **منوی همبرگری اختصاصی** — ناوبری تمیز و مدرن مخصوص نمایشگرهای کوچیک
-- ⚡ **رابط کاربری سبک و مینیمال** — بدون شلوغی، فقط چیزی که لازم داری
+## 🔥 Key Features
 
-## 🛠️ تکنولوژی‌ها
+- ⚛️ **Built with React** — component-driven architecture, fast and scalable
+- 🎥 **Live TMDB API integration** — access to thousands of movies with accurate, up-to-date info
+- 🔍 **Smart movie search** — find any movie the moment you start typing
+- 📱 **Fully responsive** — a seamless experience across mobile, tablet, and desktop
+- 🍔 **Custom hamburger menu** — clean, modern navigation built for small screens
+- ⚡ **Lightweight, minimal UI** — no clutter, just what you need
 
-| بخش | تکنولوژی |
+## 🛠️ Tech Stack
+
+| Layer | Technology |
 |---|---|
-| فرانت‌اند | React.js |
-| منبع داده | TMDB API |
-| طراحی | Responsive CSS |
+| Frontend | React.js |
+| Data Source | TMDB API |
+| Styling | Responsive CSS |
 
-## 🚀 نصب و اجرا
+## 🚀 Getting Started
 
-```bash
-# کلون کردن پروژه
-git clone https://github.com/your-username/filmo.git
+\`\`\`bash
+# Clone the repository
+git clone https://github.com/your-username/cinemora.git
 
-# ورود به پوشه پروژه
+# Navigate into the project folder
 cd CINEMORA
 
-# نصب پکیج‌ها
+# Install dependencies
 npm install
 
-# اجرای پروژه
+# Run the project
 npm start
-```
+\`\`\`
 
-> ⚠️ برای اجرای پروژه به یک API Key از [TMDB](https://www.themoviedb.org/documentation/api) نیاز داری. کلید خودت رو در فایل `.env` قرار بده:
-> ```
+> ⚠️ You'll need an API Key from [TMDB](https://www.themoviedb.org/documentation/api) to run this project. Add your key to a `.env` file:
+> \`\`\`
 > REACT_APP_TMDB_API_KEY=your_api_key_here
-> ```
+> \`\`\`
 
-## 📌 در آینده
+## 📌 Roadmap
 
-- [ ] اضافه شدن صفحه جزئیات فیلم
-- [ ] لیست علاقه‌مندی‌ها (Watchlist)
-- [ ] دارک‌مود
+- [ ] Movie details page
+- [ ] Watchlist / favorites
+- [ ] Dark mode
 
 ---
 
 <div align="center">
 
-ساخته‌شده با ❤️ و کلی فنجون قهوه ☕
+Built with ❤️ and way too much coffee ☕
 
 </div>
